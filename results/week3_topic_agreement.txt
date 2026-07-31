@@ -1,0 +1,24 @@
+=== abstention asymmetry (full, n=4528) ===
+LLM labels Off-topic: 2416 (53%) | LDA labels Off-topic: 0 (cannot abstain)
+
+=== topic agreement (filtered, both assign a risk category, n=2010) ===
+exact category agreement: 1209/2010 = 60%
+
+rows=LDA, cols=LLM (counts):
+LDA\LLM     Port Freight  Vessel  Invtry   Regul Downstr
+Port         752      22      13      16     119      64
+Vessel        34       7      12       9      52      31
+Invtry        17       8       8      72      58      39
+Regul         74      13      14       9     291      23
+Downstr       48      14      25      20      64      82
+(LDA never uses Freight Rate; LLM distributes across all — see counts)
+
+=== qualitative examples (LLM vs LDA divergence) ===
+  [LLM abstains, LDA forces high risk] LLM=Off-topic / Not /sev1 LDA=Regulatory, Lega/sev4.0
+     "Greek and U . S . Naval Forces conduct passing exercise in Persian Gulf"
+  [LLM abstains, LDA forces high risk] LLM=Off-topic / Not /sev1 LDA=Downstream Econo/sev4.0
+     "Is the Mediterranean Basin really a hotspot of environmental change ?"
+  [LLM low / LDA high severity] LLM=Off-topic / Not /sev1 LDA=Port/Terminal Co/sev4.9
+     "Egypt first female ship captain Marwa Elselehdar blamed for blocking the Suez Canal despit"
+  [LLM low / LDA high severity] LLM=Off-topic / Not /sev1 LDA=Port/Terminal Co/sev4.9
+     "Egypt first female ship captain Marwa Elselehdar blamed for blocking the Suez Canal despit"

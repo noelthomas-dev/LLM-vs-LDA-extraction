@@ -1,0 +1,8 @@
+topic,category,severity,note
+0,Inventory & Goods Shortage,4,"shortage, trade, crew, blockage, covid"
+1,Vessel Rerouting & Capacity Loss,3,"fuzzy topic — news, port, africa, navy, carrier"
+2,"Regulatory, Legal & Geopolitical Risk",4,"compensation, owner, seize, billion, authority"
+3,Geopolitical / Market Impact,4,"oil, price, china, iran, russia, war, market"
+4,Downstream Economic Impact,4,"supply, chain, delay, car, impact, cut"
+5,Port Congestion & Delay (grounding),5,"ship, stick, cargo, refloat, strand, vessel"
+6,Port/Terminal Congestion & Delay (backlog),5,"container, block, backlog, jam, clear, traffic"

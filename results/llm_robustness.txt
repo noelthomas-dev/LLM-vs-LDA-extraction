@@ -1,0 +1,5 @@
+ROBUSTNESS (reworded prompt, n=900 of 900):
+  category agreement: 77.2%
+  severity exact 83.4% | within +/-1 99.3% | Pearson +0.943
+  daily corr vs capacity (n=61): original -0.438  reworded -0.427
+  daily corr vs n_total: original -0.515  reworded -0.518

@@ -1,0 +1,93 @@
+[15:44:34] cooling down 300s to clear any rate-limit penalty before starting...
+[15:49:34] fetching daily news-volume timeline (1 call)...
+[15:56:54]   saved daily news-volume series -> /Users/mac/data/raw/gdelt_daily_news_volume.csv
+[15:59:27]   2021-03-01: 17 distinct headlines (running total 17)
+[16:02:15]   2021-03-02: 32 distinct headlines (running total 49)
+[16:04:54]   2021-03-03: 41 distinct headlines (running total 90)
+[16:06:40]   2021-03-04: 49 distinct headlines (running total 139)
+[16:10:11]   2021-03-05: 32 distinct headlines (running total 171)
+[16:12:49]   2021-03-06: 21 distinct headlines (running total 192)
+[16:13:52]   2021-03-07: 13 distinct headlines (running total 205)
+[16:22:29]   !! gave up on 20210308000000 (persistent throttle)
+[16:22:29]   2021-03-08: THROTTLED -> queued for backfill
+[16:30:59]   !! gave up on 20210309000000 (persistent throttle)
+[16:30:59]   2021-03-09: THROTTLED -> queued for backfill
+[17:02:03]   !! gave up on 20210310000000 (persistent throttle)
+[17:02:03]   2021-03-10: THROTTLED -> queued for backfill
+[17:07:04]   2021-03-11: 19 distinct headlines (running total 224)
+[17:09:39]   2021-03-12: 21 distinct headlines (running total 245)
+[17:18:18]   !! gave up on 20210313000000 (persistent throttle)
+[17:18:18]   2021-03-13: THROTTLED -> queued for backfill
+[17:19:28]   2021-03-14: 12 distinct headlines (running total 257)
+[17:22:09]   2021-03-15: 19 distinct headlines (running total 276)
+[17:30:38]   !! gave up on 20210316000000 (persistent throttle)
+[17:30:38]   2021-03-16: THROTTLED -> queued for backfill
+[17:32:29]   2021-03-17: 18 distinct headlines (running total 294)
+[17:33:14]   2021-03-18: 58 distinct headlines (running total 352)
+[17:34:19]   2021-03-19: 21 distinct headlines (running total 373)
+[17:42:55]   !! gave up on 20210320000000 (persistent throttle)
+[17:42:55]   2021-03-20: THROTTLED -> queued for backfill
+[17:43:55]   2021-03-21: 13 distinct headlines (running total 386)
+[17:45:48]   2021-03-22: 31 distinct headlines (running total 417)
+[17:46:59]   2021-03-23: 32 distinct headlines (running total 449)
+[17:47:29]   2021-03-24: 113 distinct headlines (running total 562)
+[17:50:03]   2021-03-25: 134 distinct headlines (running total 696)
+[17:51:50]   2021-03-26: 132 distinct headlines (running total 828)
+[17:53:38]   2021-03-27: 149 distinct headlines (running total 977)
+[17:54:08]   2021-03-28: 152 distinct headlines (running total 1129)
+[17:57:53]   2021-03-29: 107 distinct headlines (running total 1236)
+[18:06:46]   !! gave up on 20210330000000 (persistent throttle)
+[18:06:46]   2021-03-30: THROTTLED -> queued for backfill
+[18:11:43]   2021-03-31: 161 distinct headlines (running total 1397)
+[18:12:15]   2021-04-01: 113 distinct headlines (running total 1510)
+[18:20:47]   !! gave up on 20210402000000 (persistent throttle)
+[18:20:47]   2021-04-02: THROTTLED -> queued for backfill
+[18:48:04]   !! gave up on 20210403000000 (persistent throttle)
+[18:48:04]   2021-04-03: THROTTLED -> queued for backfill
+[18:59:27]   !! gave up on 20210404000000 (persistent throttle)
+[18:59:27]   2021-04-04: THROTTLED -> queued for backfill
+[19:01:21]   2021-04-05: 192 distinct headlines (running total 1702)
+[19:10:02]   !! gave up on 20210406000000 (persistent throttle)
+[19:10:02]   2021-04-06: THROTTLED -> queued for backfill
+[19:14:52]   2021-04-07: 177 distinct headlines (running total 1879)
+[19:16:14]   2021-04-08: 101 distinct headlines (running total 1980)
+[19:21:08]   2021-04-09: 122 distinct headlines (running total 2102)
+[19:22:14]   2021-04-10: 51 distinct headlines (running total 2153)
+[19:28:09]   2021-04-11: 62 distinct headlines (running total 2215)
+[19:30:49]   2021-04-12: 130 distinct headlines (running total 2345)
+[19:31:58]   2021-04-13: 68 distinct headlines (running total 2413)
+[19:32:35]   2021-04-14: 110 distinct headlines (running total 2523)
+[19:33:06]   2021-04-15: 117 distinct headlines (running total 2640)
+[19:34:15]   2021-04-16: 90 distinct headlines (running total 2730)
+[19:35:21]   2021-04-17: 42 distinct headlines (running total 2772)
+[19:39:45]   2021-04-18: 39 distinct headlines (running total 2811)
+[19:41:38]   2021-04-19: 105 distinct headlines (running total 2916)
+[19:42:43]   2021-04-20: 86 distinct headlines (running total 3002)
+[19:43:13]   2021-04-21: 81 distinct headlines (running total 3083)
+[19:43:44]   2021-04-22: 94 distinct headlines (running total 3177)
+[19:51:17]   2021-04-23: 94 distinct headlines (running total 3271)
+[19:57:16]   2021-04-24: 58 distinct headlines (running total 3329)
+[19:57:47]   2021-04-25: 57 distinct headlines (running total 3386)
+[20:01:32]   2021-04-26: 86 distinct headlines (running total 3472)
+[20:02:02]   2021-04-27: 91 distinct headlines (running total 3563)
+[20:03:12]   2021-04-28: 79 distinct headlines (running total 3642)
+[20:04:20]   2021-04-29: 97 distinct headlines (running total 3739)
+[20:26:42]   2021-04-30: 76 distinct headlines (running total 3815)
+[20:26:42] == backfill round 1: 11 day(s) to retry ==
+[20:48:30]   [backfill] 2021-03-08: 26 distinct headlines
+[20:49:43]   [backfill] 2021-03-09: 29 distinct headlines
+[21:05:01]   !! gave up on 20210310000000 (persistent throttle)
+[21:16:22]   [backfill] 2021-03-13: 14 distinct headlines
+[21:28:11]   [backfill] 2021-03-16: 30 distinct headlines
+[21:28:38]   [backfill] 2021-03-20: 17 distinct headlines
+[21:31:33]   [backfill] 2021-03-30: 153 distinct headlines
+[21:38:54]   [backfill] 2021-04-02: 130 distinct headlines
+[21:39:23]   [backfill] 2021-04-03: 100 distinct headlines
+[21:48:06]   !! gave up on 20210404000000 (persistent throttle)
+[21:51:41]   [backfill] 2021-04-06: 172 distinct headlines
+[21:51:41] == backfill round 2: 2 day(s) to retry ==
+[21:53:58]   [backfill] 2021-03-10: 16 distinct headlines
+[21:54:25]   [backfill] 2021-04-04: 180 distinct headlines
+[21:54:25] DONE. 4682 distinct headlines across 61 days -> /Users/mac/data/raw/suez_corpus.csv
+[21:54:25] peak day 2021-04-05 = 192
+[21:54:25] all 61 days collected, no gaps

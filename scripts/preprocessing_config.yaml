@@ -1,0 +1,45 @@
+# Preprocessing config — LDA vs LLM Risk Extraction (Suez 2021, news-headline corpus)
+# One frozen pipeline, one shared surviving document set, two views (LLM vs LDA).
+# Every decision here is deliberately simple and one-sentence-justifiable (short-paper "fair comparison" defense).
+
+corpus:
+  input:  data/raw/suez_corpus.csv
+  output: data/processed/suez_corpus_clean.csv
+  text_field: title          # the document text = the article headline
+  date_field: date           # daily aggregation key
+
+language:
+  # Corpus already pulled with GDELT sourcelang:english; this is a cheap safety net.
+  min_latin_char_ratio: 0.5  # drop titles whose letters are mostly non-Latin (stray non-English)
+
+boilerplate:
+  # News headlines carry an outlet tag on the end (" ... | Reuters", " ... - The Guardian").
+  # Strip a trailing segment ONLY when it is short enough to be a source name, so real titles are untouched.
+  strip_trailing_source: true
+  delimiters: [" | ", " – ", " — ", " - ", " :: "]
+  max_trailing_tokens: 5     # trailing segment must be <=5 words to be treated as boilerplate
+  min_head_tokens: 3         # and the remaining headline must keep >=3 words
+  max_passes: 2              # handle at most two stacked tags (e.g. "... - Section | Outlet")
+
+dedup:
+  # Wire syndication repeats the same story across outlets. Collapse duplicates WITHIN a day
+  # (keeps legitimate cross-day recurrence of ongoing coverage).
+  scope: within_day
+  key_normalization: [lowercase, strip_nonalnum, collapse_whitespace]
+
+llm_view:
+  # Light touch: the LLM reads natural text. Keep casing and punctuation; only boilerplate is removed.
+  field: clean_title
+
+lda_view:
+  # Heavier normalization for bag-of-words LDA.
+  lowercase: true
+  token_pattern: "[a-z]+"    # letters only -> also removes numbers
+  min_token_len: 3
+  lemmatize: true            # WordNet, noun then verb
+  stopwords: nltk_english
+  extra_stopwords: [suez, canal, ever, given, evergiven, egypt, egyptian]  # query/event terms present by construction; non-discriminative
+  # NOTE: extra_stopwords is intentionally small; revisit during the Week-2 coherence sweep if topics look degenerate.
+
+shared_doc_set: true         # both views are produced from the SAME surviving rows
+random_seed: 42
