@@ -36,5 +36,3 @@ All scripts use paths relative to this project root, so run them from here.
   Do NOT re-host the raw CSV — regenerate via the API. AIS-derived estimate, not official SCA counts.
 - **GDELT** (corpus): headlines + metadata only (no article bodies), English-only.
 
-## Status
-Week 1 (data + preprocessing) done. Next: Week 2 — LDA coherence sweep for k, then LLM extraction.
