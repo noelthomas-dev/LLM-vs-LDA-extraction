@@ -1,6 +1,6 @@
 # LDA vs. LLM Risk Extraction — 2021 Suez Canal Crisis
 
-Short (4-page) paper for IEEE BDCAT. Tests whether an LLM extracts a better-calibrated
+Short (4-page) paper. Tests whether an LLM extracts a better-calibrated
 supply-chain-risk **severity** signal than LDA from the same news text, validated against
 an external physical ground truth (daily Suez Canal transit volume, IMF PortWatch).
 
