@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# IMF PortWatch data: not redistributed, see README
+data/ground_truth/portwatch_suez_transits_daily.csv

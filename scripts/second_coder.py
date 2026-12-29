@@ -1,8 +1,16 @@
 #!/usr/bin/env python3
 """
-Day 8-9 second-coder: an INDEPENDENT annotator (Opus 4.8) labels each LDA topic's
-top-words with category + severity, blind to the original single-coder labels.
+Second coding of the LDA topics: labels each topic's top words with category + severity,
+blind to the original (human) coder's labels.
+
+Coder 2 is Claude Opus 4.8, the SAME LLM used for extraction (llm_extract.py), so this is
+NOT an independent human check.
+
 Reports inter-coder agreement (category exact %, Cohen's kappa, severity exact/+-1/Pearson).
+Categories are compared here as RAW label strings, giving 2/7 agreement. The paper first maps
+both codings to the shared six-category taxonomy, giving 3/7 (kappa 0.28).
+
+Calls the Anthropic API (needs ANTHROPIC_API_KEY; costs money).
 Writes results/lda_topic_labels_coder2.csv.
 """
 import csv, json, sys

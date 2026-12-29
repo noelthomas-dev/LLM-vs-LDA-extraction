@@ -1,6 +1,6 @@
 [15:44:34] cooling down 300s to clear any rate-limit penalty before starting...
 [15:49:34] fetching daily news-volume timeline (1 call)...
-[15:56:54]   saved daily news-volume series -> /Users/mac/data/raw/gdelt_daily_news_volume.csv
+[15:56:54]   saved daily news-volume series -> data/raw/gdelt_daily_news_volume.csv
 [15:59:27]   2021-03-01: 17 distinct headlines (running total 17)
 [16:02:15]   2021-03-02: 32 distinct headlines (running total 49)
 [16:04:54]   2021-03-03: 41 distinct headlines (running total 90)
@@ -88,6 +88,6 @@
 [21:51:41] == backfill round 2: 2 day(s) to retry ==
 [21:53:58]   [backfill] 2021-03-10: 16 distinct headlines
 [21:54:25]   [backfill] 2021-04-04: 180 distinct headlines
-[21:54:25] DONE. 4682 distinct headlines across 61 days -> /Users/mac/data/raw/suez_corpus.csv
+[21:54:25] DONE. 4682 distinct headlines across 61 days -> data/raw/suez_corpus.csv
 [21:54:25] peak day 2021-04-05 = 192
 [21:54:25] all 61 days collected, no gaps

@@ -1,0 +1,10 @@
+# Pinned versions were run together on Python 3.14.3 (macOS arm64).
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+nltk==3.10.0
+PyYAML==6.0.3
+# Only needed for the scripts that call the Claude API; not pinned because those were not re-run.
+anthropic

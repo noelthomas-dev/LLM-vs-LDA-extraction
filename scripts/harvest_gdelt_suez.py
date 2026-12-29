@@ -4,7 +4,7 @@ Harvest GDELT English news headlines about the 2021 Suez Canal blockage.
 Window: 2021-03-01 .. 2021-04-30 (matches PortWatch ground-truth window).
 Documents = article titles (headlines). Adaptive slicing on high-volume days,
 within-day title dedup, rate-limited. Saves incrementally.
-Output: /Users/mac/data/raw/suez_corpus.csv
+Output: data/raw/suez_corpus.csv
 """
 import urllib.request, urllib.parse, json, time, csv, re, sys, datetime
 
